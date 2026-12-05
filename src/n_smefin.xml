@@ -13221,22 +13221,22 @@ For the full license text, see the link above.</lic>
           <x>Biillavuoddjit gal miiget dorvii, go biipemis ii leat
           gaskage.</x>
 
-          <xt>Autoilijat taitavat nojata äänitorviinsa, kun toitotus ei hetkeksikään lakkaa.</xt><!-- oc -->
+          <xt>Autoilijat taitavat nojata äänitorviinsa, kun toitotus ei hetkeksikään lakkaa.</xt>
         </xg>
       </tg>
     </mg>
 
-    <mg><!-- oc -->
-      <tg xml:lang="fin"><!-- oc -->
-        <t pos="N">käyrätorvi</t><!-- oc -->
+    <mg>
+      <tg xml:lang="fin">
+        <t pos="N">käyrätorvi</t>
 
         <xg>
           <x>Dorve lea čuojanas.</x>
 
-          <xt>Käyrätorvi on soitin.</xt><!-- oc -->
+          <xt>Käyrätorvi on soitin.</xt>
         </xg>
-      </tg><!-- oc -->
-    </mg><!-- oc -->
+      </tg>
+    </mg>
   </e>
 
   <e>
@@ -13287,7 +13287,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Jaskesvuohta ii leatge du dovdomearka.</x>
 
-          <xt>Hiljaisuus ei tosiaankaan ole sinun tuntomerkkisi.</xt><!-- oc -->
+          <xt>Hiljaisuus ei tosiaankaan ole sinun tuntomerkkisi.</xt>
         </xg>
       </tg>
     </mg>
@@ -13365,26 +13365,26 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Dronnet ráđđii 35 jagi.</x>
 
-          <xt>Kuningatar hallitsi 35 vuotta.</xt><!-- oc -->
+          <xt>Kuningatar hallitsi 35 vuotta.</xt>
         </xg>
 
         <xg>
           <x>Son ruvdnejuvvui dronnegin.</x>
 
-          <xt>Hänet kruunattiin kuningattareksi.</xt><!-- oc -->
+          <xt>Hänet kruunattiin kuningattareksi.</xt>
         </xg>
 
         <xg>
           <x>Bargovieksát leat hui lojála dronnegii.</x>
 
-          <xt>Työläisampiaiset ovat hyvin uskollisia kuningattarelleen.</xt><!-- oc -->
+          <xt>Työläisampiaiset ovat hyvin uskollisia kuningattarelleen.</xt>
         </xg>
 
         <xg>
           <x src="Rolf Olsen, Nord-Norsk sjakk nr. 1, 1980">Dronnet manná
           f3-ruvttui.</x>
 
-          <xt>Kuningatar siirtyy ruutuun f3.</xt><!-- oc -->
+          <xt>Kuningatar siirtyy ruutuun f3.</xt>
         </xg>
       </tg>
     </mg>
@@ -13920,28 +13920,28 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Eanandoalloministtar sáhttá vuolidit duollu.</x>
 
-          <xt>Maatalousministeri voi alentaa tullia.</xt><!-- oc -->
+          <xt>Maatalousministeri voi alentaa tullia.</xt>
         </xg>
       </tg>
     </mg>
 
-    <mg><!-- oc -->
-      <tg xml:lang="fin"><!-- oc -->
-        <t pos="N">routa</t><!-- oc -->
+    <mg>
+      <tg xml:lang="fin">
+        <t pos="N">routa</t>
 
         <xg>
           <x>Eatnamis lea duollu go galbmo.</x>
 
-          <xt>Kun pakastaa, maahan tulee routaa.</xt><!-- oc -->
+          <xt>Kun pakastaa, maahan tulee routaa.</xt>
         </xg>
 
         <xg>
           <x>Geainnus leat ollu rokkit duolu dihte.</x>
 
-          <xt>Tiessä on paljon kuoppia roudan takia.</xt><!-- oc -->
+          <xt>Tiessä on paljon kuoppia roudan takia.</xt>
         </xg>
-      </tg><!-- oc -->
-    </mg><!-- oc -->
+      </tg>
+    </mg>
   </e>
 
   <e>
@@ -14068,19 +14068,19 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Otne lea duorastat.</x>
 
-          <xt>Tänään on torstai.</xt><!-- oc -->
+          <xt>Tänään on torstai.</xt>
         </xg>
 
         <xg>
           <x>Girji almmuhuvvo boahtte duorastaga.</x>
 
-          <xt>Kirja julkaistaan ensi torstaina.</xt><!-- oc -->
+          <xt>Kirja julkaistaan ensi torstaina.</xt>
         </xg>
 
         <xg>
           <x>Vástádusa vuordit duorastaga mielde.</x>
 
-          <xt>Odotamme saavamme vastauksen torstain kuluessa.</xt><!-- oc -->
+          <xt>Odotamme saavamme vastauksen torstain kuluessa.</xt>
         </xg>
       </tg>
     </mg>
@@ -14595,7 +14595,7 @@ For the full license text, see the link above.</lic>
           <x>Sámediggi galgá ovddastit sámi álbmoga dáhtu ja sámiid
           beroštumiid.</x>
 
-          <xt>Saamelaiskäräjien tulee edustaa saamelaiskansan tahtoa ja saamelaisten etuja.</xt><!-- oc -->
+          <xt>Saamelaiskäräjien tulee edustaa saamelaiskansan tahtoa ja saamelaisten etuja.</xt>
         </xg>
       </tg>
     </mg>
@@ -14722,7 +14722,7 @@ For the full license text, see the link above.</lic>
           <x>Dáksevuoddji guttii mu koaffara vissui ja veahkehii mu vel tráhpá
           bajás.</x>
 
-          <xt>Taksikuski kantoi matkalaukkuni talolle ja auttoi minut myös portaita ylös.</xt><!-- oc -->
+          <xt>Taksikuski kantoi matkalaukkuni talolle ja auttoi minut myös portaita ylös.</xt>
         </xg>
       </tg>
     </mg>
@@ -14986,7 +14986,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Sii vurdet ollu turisttaid boahtte dálvvi.</x>
 
-          <xt>He odottavat paljon turisteja ensi talveksi.</xt><!-- oc -->
+          <xt>He odottavat paljon turisteja ensi talveksi.</xt>
         </xg>
       </tg>
     </mg>
@@ -15559,18 +15559,24 @@ For the full license text, see the link above.</lic>
 
     <mg>
       <tg xml:lang="fin">
+	<re>nissonas</re>
         <t pos="N">äiti</t>
 
         <xg>
           <x>Eadni lea goarrumin goikkehiid.</x>
-
-          <xt>Äiti ompelee nutukkaita.</xt><!-- oc -->
+          <xt>Äiti ompelee nutukkaita.</xt>
         </xg>
+      </tg>
+    </mg>
+    <mg>
+      <tg xml:lang="fin">
+	<re>eallis ja lottis</re>
+	<t pos="N">emo</t>
 
         <xg>
           <x>Lottiid eadni ii guođe čivggaidis.</x>
 
-          <xt>Lintuäiti ei jätä poikasiaan.</xt><!-- oc -->
+          <xt>Lintuemo ei jätä poikasiaan.</xt>
         </xg>
       </tg>
     </mg>
@@ -15602,37 +15608,37 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>eahkedis</x>
 
-          <xt>illalla</xt><!-- oc -->
+          <xt>illalla</xt>
         </xg>
 
         <xg>
           <x>maŋŋit eahkedis</x>
 
-          <xt>myöhään illalla</xt><!-- oc -->
+          <xt>myöhään illalla</xt>
         </xg>
 
         <xg>
           <x>diibmu ovcci eahkedis</x>
 
-          <xt>kello yhdeksän illalla</xt><!-- oc -->
+          <xt>kello yhdeksän illalla</xt>
         </xg>
 
         <xg>
           <x>Plána lea bingo lágidit eahkeda mielde.</x>
 
-          <xt>Tarkoitus on järjestää illan mittaan bingo.</xt><!-- oc -->
+          <xt>Tarkoitus on järjestää illan mittaan bingo.</xt>
         </xg>
 
         <xg>
           <x>Sii barget iđidis eahkedii.</x>
 
-          <xt>He työskentelevät aamusta iltaan.</xt><!-- oc -->
+          <xt>He työskentelevät aamusta iltaan.</xt>
         </xg>
 
         <xg>
           <x>Buorre eahket!</x>
 
-          <xt>Hyvää iltaa!</xt><!-- oc -->
+          <xt>Hyvää iltaa!</xt>
         </xg>
       </tg>
     </mg>
@@ -15650,13 +15656,13 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Konferánsa álgá maŋŋebárgga eahketbeaivve.</x>
 
-          <xt>Konferenssi alkaa tiistai-iltapäivällä.</xt><!-- oc -->
+          <xt>Konferenssi alkaa tiistai-iltapäivällä.</xt>
         </xg>
 
         <xg>
           <x>Mii oaidnalit eahketbeaivvi.</x>
 
-          <xt>Nähdään iltapäivällä.</xt><!-- oc -->
+          <xt>Nähdään iltapäivällä.</xt>
         </xg>
       </tg>
     </mg>
@@ -15770,7 +15776,7 @@ For the full license text, see the link above.</lic>
           <x>Eaktun lea ahte buot boares áiddit mat eai leat plánas mielde,
           galget gaikojuvvot.</x>
 
-          <xt>Ehtona on, että kaikki suunnitelmaan kuulumattomat vanhat aidat puretaan.</xt><!-- oc -->
+          <xt>Ehtona on, että kaikki suunnitelmaan kuulumattomat vanhat aidat puretaan.</xt>
         </xg>
       </tg>
     </mg>
@@ -15884,7 +15890,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Sámi nissoniid eallin lea rievdan.</x>
 
-          <xt>Saamelaisnaisten elämä on muuttunut.</xt><!-- oc -->
+          <xt>Saamelaisnaisten elämä on muuttunut.</xt>
         </xg>
       </tg>
     </mg>
@@ -16130,25 +16136,25 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Juolggit dušše guoskkastit eatnamii.</x>
 
-          <xt>Jalat tuskin koskettavat maata.</xt><!-- oc -->
+          <xt>Jalat tuskin koskettavat maata.</xt>
         </xg>
 
         <xg>
           <x>Lea johtolat sihke eatnamis, čázis ja áimmus.</x>
 
-          <xt>Liikennettä on niin maalla, vedessä kuin ilmassa.</xt><!-- oc -->
+          <xt>Liikennettä on niin maalla, vedessä kuin ilmassa.</xt>
         </xg>
 
         <xg>
           <x>Vuoigatvuođat eatnamiidda ja čáziide.</x>
 
-          <xt>Oikeudet maahan ja veteen.</xt><!-- oc -->
+          <xt>Oikeudet maahan ja veteen.</xt>
         </xg>
 
         <xg>
           <x>Dá lea mu eana, son logai.</x>
 
-          <xt>”Tämä on minun maatani”, hän sanoi.</xt><!-- oc -->
+          <xt>”Tämä on minun maatani”, hän sanoi.</xt>
         </xg>
       </tg>
     </mg>
@@ -16324,7 +16330,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Mu eanu lei váldán badjelasas ádjá dállodoalu.</x>
 
-          <xt>Enoni oli ottanut isoisän maatilan hoitaakseen.</xt><!-- oc -->
+          <xt>Enoni oli ottanut isoisän maatilan hoitaakseen.</xt>
         </xg>
       </tg>
     </mg>
@@ -16355,17 +16361,17 @@ For the full license text, see the link above.</lic>
       </tg>
     </mg>
 
-    <mg><!-- oc -->
-      <tg xml:lang="fin"><!-- oc -->
-        <t pos="N">luonne</t><!-- oc -->
+    <mg>
+      <tg xml:lang="fin">
+        <t pos="N">luonne</t>
 
         <xg>
           <x>Eamis leamaš son juo nu.</x>
 
-          <xt>Sellainen hänen luonteensa on aina ollut.</xt><!-- oc -->
+          <xt>Sellainen hänen luonteensa on aina ollut.</xt>
         </xg>
-      </tg><!-- oc -->
-    </mg><!-- oc -->
+      </tg>
+    </mg>
   </e>
 
   <e>
@@ -17313,12 +17319,12 @@ For the full license text, see the link above.</lic>
 
     <mg>
       <tg xml:lang="fin">
-        <t pos="N">puro</t>
+        <t pos="N">syvä puro</t>
 
         <xg>
           <x>Fielbmá lea čiekŋalis jogaš, mas lea unnán rávdnji.</x>
 
-          <xt>Fielbmá on syvä puro, jonka virtaus on heikko.</xt><!-- oc -->
+          <xt>Fielbmá on syvä puro, jonka virtaus on heikko.</xt>
         </xg>
       </tg>
     </mg>
@@ -17348,28 +17354,28 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Sis ledje doarvái vejolašvuođat nahkehit spáppa fierbmái.</x>
 
-          <xt>Heillä oli yllin kyllin tilaisuuksia saada pallo verkkoon.</xt><!-- oc -->
+          <xt>Heillä oli yllin kyllin tilaisuuksia saada pallo verkkoon.</xt>
         </xg>
 
         <xg>
           <x>heavnnifierbmi</x>
 
-          <xt>hämähäkinverkko, seitti</xt><!-- oc -->
+          <xt>hämähäkinverkko, seitti</xt>
         </xg>
       </tg>
     </mg>
 
-    <mg><!-- oc -->
-      <tg xml:lang="fin"><!-- oc -->
-        <t pos="N">lentopallo</t><!-- oc -->
+    <mg>
+      <tg xml:lang="fin">
+        <t pos="N">lentopallo</t>
 
         <xg>
           <x>fierbmespábba</x>
 
-          <xt>lentopallo</xt><!-- oc -->
+          <xt>lentopallo</xt>
         </xg>
-      </tg><!-- oc -->
-    </mg><!-- oc -->
+      </tg>
+    </mg>
   </e>
 
   <e>
@@ -17408,13 +17414,13 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Lea hávski jogŋet fiertun.</x>
 
-          <xt>Puolukoita on ihana poimia poutasäällä.</xt><!-- oc -->
+          <xt>Puolukoita on ihana poimia poutasäällä.</xt>
         </xg>
 
         <xg>
           <x>Son sávvá fierttu lávvordahkii.</x>
 
-          <xt>Hän toivoo lauantaiksi poutaa.</xt><!-- oc -->
+          <xt>Hän toivoo lauantaiksi poutaa.</xt>
         </xg>
       </tg>
     </mg>
@@ -17431,29 +17437,29 @@ For the full license text, see the link above.</lic>
       </tg>
     </mg>
 
-    <mg><!-- oc -->
-      <tg xml:lang="fin"><!-- oc -->
-        <t pos="N">laskuvesi</t><!-- oc -->
+    <mg>
+      <tg xml:lang="fin">
+        <t pos="N">laskuvesi</t>
 
         <xg>
           <x>Fiervá ja ulli ahcet ja cohkot vurrolagaid.</x>
 
-          <xt>Laskuvesi ja nousuvesi vuorottelevat.</xt><!-- oc -->
+          <xt>Laskuvesi ja nousuvesi vuorottelevat.</xt>
         </xg>
-      </tg><!-- oc -->
-    </mg><!-- oc -->
+      </tg>
+    </mg>
 
-    <mg><!-- oc -->
-      <tg xml:lang="fin"><!-- oc -->
-        <t pos="N">vuorovesiranta</t><!-- oc -->
+    <mg>
+      <tg xml:lang="fin">
+        <t pos="N">vuorovesiranta</t>
 
         <xg>
           <x>Dál ii leat šat lohpi čollet fiervvás.</x>
 
-          <xt>Vuorovesirannalla ei enää saa perata kaloja.</xt><!-- oc -->
+          <xt>Vuorovesirannalla ei enää saa perata kaloja.</xt>
         </xg>
-      </tg><!-- oc -->
-    </mg><!-- oc -->
+      </tg>
+    </mg>
   </e>
 
   <e>
@@ -17834,7 +17840,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Mun álgen čoaggit friddjamearkkaid.</x>
 
-          <xt>Aloin kerätä postimerkkejä.</xt><!-- oc -->
+          <xt>Aloin kerätä postimerkkejä.</xt>
         </xg>
       </tg>
     </mg>
@@ -17900,13 +17906,13 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Mun anán das fuola.</x>
 
-          <xt>Pidän siitä huolen.</xt><!-- oc -->
+          <xt>Pidän siitä huolen.</xt>
         </xg>
 
         <xg>
           <x>Mun anán sus fuola.</x>
 
-          <xt>Pidän hänestä huolta.</xt><!-- oc -->
+          <xt>Pidän hänestä huolta.</xt>
         </xg>
       </tg>
     </mg>
@@ -18752,13 +18758,13 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Gapmu čájehii munnje gosa guvlui johtit.</x>
 
-          <xt>Aavistus kertoi, mihin suuntaan minun piti lähteä.</xt><!-- oc -->
+          <xt>Aavistus kertoi, mihin suuntaan minun piti lähteä.</xt>
         </xg>
 
         <xg>
           <x>Mun dovden gamus juo ahte ean šatta deaivvadit.</x>
 
-          <xt>Minulla oli aavistus, ettemme enää tapaisi.</xt><!-- oc -->
+          <xt>Minulla oli aavistus, ettemme enää tapaisi.</xt>
         </xg>
       </tg>
     </mg>
@@ -18872,7 +18878,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Duorastaga maŋŋá gaskabeaivve rahppo čájáhus.</x>
 
-          <xt>Näyttely avataan torstaina keskipäivän jälkeen.</xt><!-- oc -->
+          <xt>Näyttely avataan torstaina keskipäivän jälkeen.</xt>
         </xg>
       </tg>
     </mg>
@@ -18889,17 +18895,17 @@ For the full license text, see the link above.</lic>
       </tg>
     </mg>
 
-    <mg><!-- oc -->
-      <tg xml:lang="fin"><!-- oc -->
-        <t pos="N">lounas</t><!-- oc -->
+    <mg>
+      <tg xml:lang="fin">
+        <t pos="N">lounas</t>
 
         <xg>
           <x>Mii boraimet gaskabeivviid.</x>
 
-          <xt>Söimme lounasta.</xt><!-- oc -->
+          <xt>Söimme lounasta.</xt>
         </xg>
-      </tg><!-- oc -->
-    </mg><!-- oc -->
+      </tg>
+    </mg>
   </e>
 
   <e>
@@ -18914,13 +18920,13 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Bohten ruoktut ovdalaš gaskaija.</x>
 
-          <xt>Tulin kotiin vähän ennen keskiyötä.</xt><!-- oc -->
+          <xt>Tulin kotiin vähän ennen keskiyötä.</xt>
         </xg>
 
         <xg>
           <x>Gávpi lea rabas gaskaidjii.</x>
 
-          <xt>Kauppa on auki keskiyöhön asti.</xt><!-- oc -->
+          <xt>Kauppa on auki keskiyöhön asti.</xt>
         </xg>
       </tg>
     </mg>
@@ -18986,13 +18992,13 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Otne lea gaskavahkku.</x>
 
-          <xt>Tänään on keskiviikko.</xt><!-- oc -->
+          <xt>Tänään on keskiviikko.</xt>
         </xg>
 
         <xg>
           <x>Festivála álgá gaskavahku.</x>
 
-          <xt>Festivaali alkaa keskiviikkona.</xt><!-- oc -->
+          <xt>Festivaali alkaa keskiviikkona.</xt>
         </xg>
       </tg>
     </mg>
@@ -19453,34 +19459,34 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Dat lei munnje vuosttaš geardi.</x>
 
-          <xt>Se oli minulle ensimmäinen kerta.</xt><!-- oc -->
+          <xt>Se oli minulle ensimmäinen kerta.</xt>
         </xg>
       </tg>
     </mg>
 
-    <mg><!-- oc -->
-      <tg xml:lang="fin"><!-- oc -->
-        <t pos="N">kerros</t><!-- oc -->
+    <mg>
+      <tg xml:lang="fin">
+        <t pos="N">kerros</t>
 
         <xg>
           <x>Mun orun duon geardeviesu gávccát gearddis.</x>
 
-          <xt>Asun tuon kerrostalon kahdeksannessa kerroksessa.</xt><!-- oc -->
+          <xt>Asun tuon kerrostalon kahdeksannessa kerroksessa.</xt>
         </xg>
-      </tg><!-- oc -->
-    </mg><!-- oc -->
+      </tg>
+    </mg>
 
-    <mg><!-- oc -->
-      <tg xml:lang="fin"><!-- oc -->
-        <t pos="N">sukupolvi</t><!-- oc -->
+    <mg>
+      <tg xml:lang="fin">
+        <t pos="N">sukupolvi</t>
 
         <xg>
           <x>Nuorat geardi berošta eará áššiin go boarráset geardi.</x>
 
-          <xt>Nuorempaa sukupolvea kiinnostavat eri asiat kuin vanhempaa sukupolvea.</xt><!-- oc -->
+          <xt>Nuorempaa sukupolvea kiinnostavat eri asiat kuin vanhempaa sukupolvea.</xt>
         </xg>
-      </tg><!-- oc -->
-    </mg><!-- oc -->
+      </tg>
+    </mg>
   </e>
 
   <e>
@@ -19639,7 +19645,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Gosa vuolgibehtet geasselupmui?</x>
 
-          <xt>Minne lähdette kesälomalle?</xt><!-- oc -->
+          <xt>Minne lähdette kesälomalle?</xt>
         </xg>
       </tg>
     </mg>
@@ -19657,7 +19663,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Su riegádanbeaivi lea geassemánu 18. beaivvi.</x>
 
-          <xt>Hänen syntymäpäivänsä on 18. kesäkuuta.</xt><!-- oc -->
+          <xt>Hänen syntymäpäivänsä on 18. kesäkuuta.</xt>
         </xg>
       </tg>
     </mg>
@@ -19711,7 +19717,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Dán geasi dárbbašan luomu.</x>
 
-          <xt>Tänä kesänä tarvitsen lomaa.</xt><!-- oc -->
+          <xt>Tänä kesänä tarvitsen lomaa.</xt>
         </xg>
       </tg>
     </mg>
@@ -20187,7 +20193,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Giehka guhkká.</x>
 
-          <xt>Käki kukkuu.</xt><!-- oc -->
+          <xt>Käki kukkuu.</xt>
         </xg>
       </tg>
     </mg>
@@ -20241,25 +20247,25 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Son bijai gieđa su birra.</x>
 
-          <xt>Hän kietoi kätensä toisen ympärille.</xt><!-- oc -->
+          <xt>Hän kietoi kätensä toisen ympärille.</xt>
         </xg>
 
         <xg>
           <x>Son bijai gieđaidis ruossalassii.</x>
 
-          <xt>Hän pani kätensä ristiin.</xt><!-- oc -->
+          <xt>Hän pani kätensä ristiin.</xt>
         </xg>
 
         <xg>
           <x>Koronaáiggi mii basaimet gieđaid dávjá.</x>
 
-          <xt>Korona-aikana pesimme käsiä usein.</xt><!-- oc -->
+          <xt>Korona-aikana pesimme käsiä usein.</xt>
         </xg>
 
         <xg>
           <x>Máret válddii su gihtii, ja dajai: "vuolgu".</x>
 
-          <xt>Máret tarttui häntä kädestä ja sanoi: ”Lähdetään!”</xt><!-- oc -->
+          <xt>Máret tarttui häntä kädestä ja sanoi: ”Lähdetään!”</xt>
         </xg>
       </tg>
     </mg>
@@ -20276,17 +20282,17 @@ For the full license text, see the link above.</lic>
       </tg>
     </mg>
 
-    <mg><!-- oc -->
-      <tg xml:lang="fin"><!-- oc -->
-        <t pos="N">kyynärtaive</t><!-- oc -->
+    <mg>
+      <tg xml:lang="fin">
+        <t pos="N">kyynärtaive</t>
 
         <xg>
           <x>Gosa ja gastte giehtagávvii.</x>
 
-          <xt>Yski ja aivasta kyynärtaipeeseen.</xt><!-- oc -->
+          <xt>Yski ja aivasta kyynärtaipeeseen.</xt>
         </xg>
-      </tg><!-- oc -->
-    </mg><!-- oc -->
+      </tg>
+    </mg>
   </e>
 
   <e>
@@ -20301,7 +20307,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Son nahkehii burssa giehtalávkii.</x>
 
-          <xt>Hän pani lompakon käsilaukkuun.</xt><!-- oc -->
+          <xt>Hän pani lompakon käsilaukkuun.</xt>
         </xg>
       </tg>
     </mg>
@@ -20319,19 +20325,19 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Sii leat ilus go besset nu ollu speallat giehtaspáppa.</x>
 
-          <xt>He ovat iloisia siitä, että saavat pelata niin paljon käsipalloa.</xt><!-- oc -->
+          <xt>He ovat iloisia siitä, että saavat pelata niin paljon käsipalloa.</xt>
         </xg>
 
         <xg>
           <x>bálkut giehtaspáppa</x>
 
-          <xt>pelata käsipalloa</xt><!-- oc -->
+          <xt>pelata käsipalloa</xt>
         </xg>
 
         <xg>
           <x>časkit giehtaspáppa</x>
 
-          <xt>pelata käsipalloa</xt><!-- oc -->
+          <xt>pelata käsipalloa</xt>
         </xg>
       </tg>
     </mg>
@@ -20349,13 +20355,13 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Son lea čállán giehtačállosa filbmii.</x>
 
-          <xt>Hän on kirjoittanut elokuvan käsikirjoituksen.</xt><!-- oc -->
+          <xt>Hän on kirjoittanut elokuvan käsikirjoituksen.</xt>
         </xg>
 
         <xg>
           <x>almmutkeahtes giehtačálus</x>
 
-          <xt>julkaisematon käsikirjoitus</xt><!-- oc -->
+          <xt>julkaisematon käsikirjoitus</xt>
         </xg>
       </tg>
     </mg>
@@ -21035,7 +21041,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Giittos eatnat.</x>
 
-          <xt>Paljon kiitoksia.</xt><!-- oc -->
+          <xt>Paljon kiitoksia.</xt>
         </xg>
       </tg>
     </mg>
@@ -21053,7 +21059,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Ollu giitu.</x>
 
-          <xt>Paljon kiitoksia.</xt><!-- oc -->
+          <xt>Paljon kiitoksia.</xt>
         </xg>
       </tg>
     </mg>
@@ -21169,7 +21175,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Son njuikii mehterbeali guhkit go gilvaleaddji.</x>
 
-          <xt>Hän hyppäsi puoli metriä pitemmälle kuin kilpailija.</xt><!-- oc -->
+          <xt>Hän hyppäsi puoli metriä pitemmälle kuin kilpailija.</xt>
         </xg>
       </tg>
     </mg>
@@ -21339,7 +21345,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Girjehildu lea ain guorus, muhto dievvá gal johtilit.</x>
 
-          <xt>Kirjahylly on vielä tyhjä, mutta täyttyy pian.</xt><!-- oc -->
+          <xt>Kirjahylly on vielä tyhjä, mutta täyttyy pian.</xt>
         </xg>
       </tg>
     </mg>
@@ -21455,7 +21461,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Mii vujiimet áibbas jávohaga girkobáikái.</x>
 
-          <xt>Ajoimme aivan vaiti kirkkopaikalle.</xt><!-- oc -->
+          <xt>Ajoimme aivan vaiti kirkkopaikalle.</xt>
         </xg>
       </tg>
     </mg>
@@ -213846,18 +213852,18 @@ For the full license text, see the link above.</lic>
       </tg>
     </mg>
 
-    <mg><!-- oc -->
-      <tg xml:lang="fin"><!-- oc -->
-        <t pos="N">jalkaterä</t><!-- oc -->
+    <mg>
+      <tg xml:lang="fin">
+        <t pos="N">jalkaterä</t>
 
         <xg>
           <x>Márehis eai galbmon juolggit go sus ledje ullobuvssat main ledje
           lábit.</x>
 
-          <xt>Máretin jalkoja ei palellut, sillä hänellä oli jalkaterälliset villahousut.</xt><!-- oc -->
+          <xt>Máretin jalkoja ei palellut, sillä hänellä oli jalkaterälliset villahousut.</xt>
         </xg>
-      </tg><!-- oc -->
-    </mg><!-- oc -->
+      </tg>
+    </mg>
   </e>
 
   <e>
@@ -214274,7 +214280,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Studeantaovttastus fállá sihke láigolanjaid ja lanjadagaid.</x>
 
-          <xt>Opiskelijoiden palvelujärjestö tarjoaa sekä vuokrahuoneita että huoneistoja.</xt><!-- oc -->
+          <xt>Opiskelijoiden palvelujärjestö tarjoaa sekä vuokrahuoneita että huoneistoja.</xt>
         </xg>
       </tg>
     </mg>
@@ -214768,7 +214774,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Áhkku bijai čalbmeglásaid glássalávddi ala.</x>
 
-          <xt>Isoäiti pani silmälasinsa ikkunalaudalle.</xt><!-- oc -->
+          <xt>Isoäiti pani silmälasinsa ikkunalaudalle.</xt>
         </xg>
       </tg>
     </mg>
@@ -215501,17 +215507,6 @@ For the full license text, see the link above.</lic>
       </tg>
     </mg>
 
-    <mg><!-- oc -->
-      <tg xml:lang="fin"><!-- oc -->
-        <t pos="N">tuulenpesä</t><!-- oc -->
-
-        <xg>
-          <x>áhčešeani lávžegihppu</x>
-
-          <xt>tuulenpesä koivussa</xt><!-- oc -->
-        </xg>
-      </tg><!-- oc -->
-    </mg><!-- oc -->
   </e>
 
   <e>
@@ -215944,7 +215939,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Leaktoráddjehus lea 50 kilomehtera diimmus.</x>
 
-          <xt>Nopeusrajoitus on 50 kilometriä tunnissa.</xt><!-- oc -->
+          <xt>Nopeusrajoitus on 50 kilometriä tunnissa.</xt>
         </xg>
       </tg>
     </mg>
@@ -216666,7 +216661,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Olgun lea njeallje lieggaceahki ja galbma oarjebiegga.</x>
 
-          <xt>Ulkona on neljä lämpöastetta ja kylmä länsituuli.</xt><!-- oc -->
+          <xt>Ulkona on neljä lämpöastetta ja kylmä länsituuli.</xt>
         </xg>
       </tg>
     </mg>
@@ -221354,7 +221349,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Guovllus lei čavges lullebiegga ja alla mearrabárut.</x>
 
-          <xt>Alueella puhalsi raikas etelätuuli, ja aallot olivat korkeita.</xt><!-- oc -->
+          <xt>Alueella puhalsi raikas etelätuuli, ja aallot olivat korkeita.</xt>
         </xg>
       </tg>
     </mg>
@@ -223107,7 +223102,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Mun osten lumuid.</x>
 
-          <xt>Ostin luumuja.</xt><!-- oc -->
+          <xt>Ostin luumuja.</xt>
         </xg>
       </tg>
     </mg>
@@ -225085,13 +225080,13 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Studeanttat ožžo máhcahaga oahpaheaddjis.</x>
 
-          <xt>Opiskelijat saivat opettajalta palautetta.</xt><!-- oc -->
+          <xt>Opiskelijat saivat opettajalta palautetta.</xt>
         </xg>
 
         <xg>
           <x>Giitu máhcahagas!</x>
 
-          <xt>Kiitos palautteesta!</xt><!-- oc -->
+          <xt>Kiitos palautteesta!</xt>
         </xg>
       </tg>
     </mg>
@@ -227440,7 +227435,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Sámi leavga libardii čábbát máttabiekkas.</x>
 
-          <xt>Saamen lippu liehui kauniisti etelätuulessa.</xt><!-- oc -->
+          <xt>Saamen lippu liehui kauniisti etelätuulessa.</xt>
         </xg>
       </tg>
     </mg>
@@ -227990,7 +227985,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Sii ádjánedje máŋga beaivvi čáskadit meahccebuollima.</x>
 
-          <xt>Heiltä kesti useita päiviä sammuttaa metsäpalo.</xt><!-- oc -->
+          <xt>Heiltä kesti useita päiviä sammuttaa metsäpalo.</xt>
         </xg>
       </tg>
     </mg>
@@ -228883,7 +228878,7 @@ For the full license text, see the link above.</lic>
           <x>Su motiivvat govvidit gelddolaš máilmmi mearragierraga
           vuolde.</x>
 
-          <xt>Hänen aiheensa kuvaavat kiehtovaa maailmaa merenpinnan alla.</xt><!-- oc -->
+          <xt>Hänen aiheensa kuvaavat kiehtovaa maailmaa merenpinnan alla.</xt>
         </xg>
       </tg>
     </mg>
@@ -229786,21 +229781,15 @@ For the full license text, see the link above.</lic>
 
     <mg>
       <tg xml:lang="fin">
-        <t pos="N">mehiläinen</t>
-      </tg>
-    </mg>
-
-    <mg><!-- oc -->
-      <tg xml:lang="fin"><!-- oc -->
-        <t pos="N">mehiläiskuningatar</t><!-- oc -->
+        <t pos="N">mehiläiskuningatar</t>
 
         <xg>
           <x>Mieđašeani bargu lea monnet.</x>
 
-          <xt>Mehiläiskuningattaren tehtävä on munia.</xt><!-- oc -->
+          <xt>Mehiläiskuningattaren tehtävä on munia.</xt>
         </xg>
-      </tg><!-- oc -->
-    </mg><!-- oc -->
+      </tg>
+    </mg>
   </e>
 
   <e>
@@ -231398,7 +231387,7 @@ For the full license text, see the link above.</lic>
           <x>Rumaš gáibida unnimusat 800 milligrámma kalsiuma
           beaivválaččat.</x>
 
-          <xt>Elimistö tarvitsee päivässä vähintään 800 milligrammaa kalsiumia.</xt><!-- oc -->
+          <xt>Elimistö tarvitsee päivässä vähintään 800 milligrammaa kalsiumia.</xt>
         </xg>
       </tg>
     </mg>
@@ -231416,7 +231405,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Suoidnemánus arvvii 72,5 millimehtera.</x>
 
-          <xt>Heinäkuussa satoi 72,5 millimetriä.</xt><!-- oc -->
+          <xt>Heinäkuussa satoi 72,5 millimetriä.</xt>
         </xg>
       </tg>
     </mg>
@@ -231579,7 +231568,7 @@ For the full license text, see the link above.</lic>
           <x>Mirkoguovddi gáskkástat gáibida álot jođánis
           buohcceviessodivššu.</x>
 
-          <xt>Kyyn purema vaatii aina nopeaa sairaalahoitoa.</xt><!-- oc -->
+          <xt>Kyyn purema vaatii aina nopeaa sairaalahoitoa.</xt>
         </xg>
       </tg>
     </mg>
@@ -231663,6 +231652,16 @@ For the full license text, see the link above.</lic>
 
   <e>
     <lg>
+      <l pos="N">moahteloddi</l>
+    </lg>
+    <mg>
+      <tg xml:lang="fin">
+	<t pos="N">parvilintu</t>
+      </tg>
+    </mg>
+  </e>
+  <e>
+    <lg>
       <l pos="N">moahti</l>
     </lg>
 
@@ -231673,15 +231672,9 @@ For the full license text, see the link above.</lic>
         <t pos="N">parvi</t>
 
         <xg>
-          <x>moahteloddi</x>
-
-          <xt>parvilintu</xt>
-        </xg>
-
-        <xg>
           <x>Duo go ledjen vázzime de girdilii olles moahti.</x>
 
-          <xt>Kun kävelin tuolla, kokonainen lintuparvi lensi tiehensä.</xt><!-- oc -->
+          <xt>Kun kävelin tuolla, kokonainen lintuparvi lensi tiehensä.</xt>
         </xg>
       </tg>
     </mg>
@@ -233676,7 +233669,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Son lei šaddan muohtauđđasa vuollái.</x>
 
-          <xt>Hän oli jäänyt lumivyöryn alle.</xt><!-- oc -->
+          <xt>Hän oli jäänyt lumivyöryn alle.</xt>
         </xg>
       </tg>
     </mg>
@@ -234864,7 +234857,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Muskavuoksá geasuha ollu turisttaid.</x>
 
-          <xt>Myskihärkä houkuttelee paljon matkailijoita.</xt><!-- oc -->
+          <xt>Myskihärkä houkuttelee paljon matkailijoita.</xt>
         </xg>
       </tg>
     </mg>
@@ -236761,24 +236754,25 @@ For the full license text, see the link above.</lic>
           <x>Gállábártnit leat nástegovva almmis, ja dárogillii gohčoduvvo
           Orions belte.</x>
 
-          <xt>Gállábártnit on taivaan tähtikuvio, jota norjaksi kutsutaan Orionin vyöksi.</xt><!-- oc -->
+          <xt>Gállábártnit on taivaan tähtikuvio, jota norjaksi kutsutaan Orionin vyöksi.</xt>
         </xg>
       </tg>
     </mg>
 
-    <mg><!-- oc -->
-      <tg xml:lang="fin"><!-- oc -->
-        <t pos="N">tähtimerkki</t><!-- oc -->
+    <mg>
+      <tg xml:lang="fin">
+        <t pos="N">tähtimerkki</t>
+        <t pos="N">horoskooppimerkki</t>
 
         <xg>
           <x>Horoskohpas leat nástegovat: fierca, vuoksá, jumežat, reabbá,
           ledjon, buhtisnieida, viehkat, skorpiuvdna, báhčči, báktebohkká,
           čáhceolmmái ja guolit.</x>
 
-          <xt>Horoskoopin tähtimerkit ovat oinas, härkä, kaksonen, rapu, leijona, neitsyt, vaaka, skorpioni, jousimies, kauris, vesimies ja kalat.</xt><!-- oc -->
+          <xt>Horoskoopin tähtimerkit ovat oinas, härkä, kaksonen, rapu, leijona, neitsyt, vaaka, skorpioni, jousimies, kauris, vesimies ja kalat.</xt>
         </xg>
-      </tg><!-- oc -->
-    </mg><!-- oc -->
+      </tg>
+    </mg>
   </e>
 
   <e>
@@ -246223,7 +246217,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Olgun leat njeallje lieggaceahki ja galbma oarjebiegga.</x>
 
-          <xt>Ulkona on neljä lämpöastetta ja kylmä länsituuli.</xt><!-- oc -->
+          <xt>Ulkona on neljä lämpöastetta ja kylmä länsituuli.</xt>
         </xg>
       </tg>
     </mg>
@@ -248234,7 +248228,7 @@ For the full license text, see the link above.</lic>
           <x>Vaikko lean dolkan olbmuin, oktonasvuođa dovdu njáhká
           váibmui.</x>
 
-          <xt>Vaikka olen kyllästynyt ihmisiin, yksinäisyys hiipii sydämeeni.</xt><!-- oc -->
+          <xt>Vaikka olen kyllästynyt ihmisiin, yksinäisyys hiipii sydämeeni.</xt>
         </xg>
       </tg>
     </mg>
@@ -251096,7 +251090,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Mun háliidan čohkkát ovdabeaŋkkas.</x>
 
-          <xt>Haluan istua etuistuimella.</xt><!-- oc -->
+          <xt>Haluan istua etuistuimella.</xt>
         </xg>
       </tg>
     </mg>
@@ -252186,7 +252180,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Buohcci berrešii oažžut buori divššu ja ovddasmorraša.</x>
 
-          <xt>Potilaan tulisi saada hyvää hoitoa ja huolenpitoa.</xt><!-- oc -->
+          <xt>Potilaan tulisi saada hyvää hoitoa ja huolenpitoa.</xt>
         </xg>
       </tg>
     </mg>
@@ -253309,7 +253303,7 @@ For the full license text, see the link above.</lic>
           <x>Dáppe gal lea nu olu olmmoš, leat dego pingviinnat mat vázzet
           maŋŋálaga.</x>
 
-          <xt>Täällä on niin paljon väkeä, että ihmiset kulkevat peräkkäin kuin pingviinit.</xt><!-- oc -->
+          <xt>Täällä on niin paljon väkeä, että ihmiset kulkevat peräkkäin kuin pingviinit.</xt>
         </xg>
       </tg>
     </mg>
@@ -260455,7 +260449,7 @@ For the full license text, see the link above.</lic>
           <x>Dál beaivvit guhkkugohtet, juohke beaivi guhkku ovttain
           rievssatlávkkiin.</x>
 
-          <xt>Nyt päivät alkavat pidentyä: joka päivä on riekonaskeleen edellistä pitempi.</xt><!-- oc -->
+          <xt>Nyt päivät alkavat pidentyä: joka päivä on riekonaskeleen edellistä pitempi.</xt>
         </xg>
       </tg>
     </mg>
@@ -262304,7 +262298,7 @@ For the full license text, see the link above.</lic>
           <x>Jus čálli lasiha iežas mearkkašumiid sitáhttii, de bidjá daid
           roahkkeruođuid sisa.</x>
 
-          <xt>Jos kirjoittaja lisää lainaukseen omia huomautuksiaan, hän panee ne hakasulkeisiin.</xt><!-- oc -->
+          <xt>Jos kirjoittaja lisää lainaukseen omia huomautuksiaan, hän panee ne hakasulkeisiin.</xt>
         </xg>
       </tg>
     </mg>
@@ -268245,7 +268239,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>geasseija savkkus</x>
 
-          <xt>kesäyön kuiskaus</xt><!-- oc -->
+          <xt>kesäyön kuiskaus</xt>
         </xg>
       </tg>
     </mg>
@@ -269613,7 +269607,7 @@ For the full license text, see the link above.</lic>
           <x>Geađgesálvvuide ii čáhkadivčče niibeávjjuge, nu lávgalagaid
           geađggit leat bardon.</x>
 
-          <xt>Kivien rakoon ei mahtuisi edes veitsen terää, niin tiiviisti ne on ladottu.</xt><!-- oc -->
+          <xt>Kivien rakoon ei mahtuisi edes veitsen terää, niin tiiviisti ne on ladottu.</xt>
         </xg>
       </tg>
     </mg>
@@ -272661,13 +272655,13 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Goappašagat mu váhnemiin leaba oahppan seavagiela.</x>
 
-          <xt>Molemmat vanhempani ovat oppineet viittomakieltä.</xt><!-- oc -->
+          <xt>Molemmat vanhempani ovat oppineet viittomakieltä.</xt>
         </xg>
 
         <xg>
           <x>Buoremusat gulahalan seavagillii.</x>
 
-          <xt>Ilmaisen itseäni parhaiten viittomakielellä.</xt><!-- oc -->
+          <xt>Ilmaisen itseäni parhaiten viittomakielellä.</xt>
         </xg>
       </tg>
     </mg>
@@ -272983,13 +272977,13 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Vuovttat šaddet sullii sentte mánus.</x>
 
-          <xt>Hiukset kasvavat noin sentin kuukaudessa.</xt><!-- oc -->
+          <xt>Hiukset kasvavat noin sentin kuukaudessa.</xt>
         </xg>
 
         <xg>
           <x>Son lea moadde sentte mu guhkit.</x>
 
-          <xt>Hän on minua muutaman sentin pitempi.</xt><!-- oc -->
+          <xt>Hän on minua muutaman sentin pitempi.</xt>
         </xg>
       </tg>
     </mg>
@@ -275410,7 +275404,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Sii geavahedje buot siskilušaid málesteapmái.</x>
 
-          <xt>He käyttivät kaikki sisälmykset ruoanlaittoon.</xt><!-- oc -->
+          <xt>He käyttivät kaikki sisälmykset ruoanlaittoon.</xt>
         </xg>
       </tg>
     </mg>
@@ -275882,7 +275876,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Mun giitalin sivdnideaddji go buot manai nu bures.</x>
 
-          <xt>Kiitin Luojaa siitä, että kaikki meni niin hyvin.</xt><!-- oc -->
+          <xt>Kiitin Luojaa siitä, että kaikki meni niin hyvin.</xt>
         </xg>
       </tg>
     </mg>
@@ -276754,7 +276748,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Váldde skeittáid mielde, de sáhtte skeittástallat jieŋa alde.</x>
 
-          <xt>Ota luistimet mukaan, niin voimme luistella jäällä!</xt><!-- oc -->
+          <xt>Ota luistimet mukaan, niin voimme luistella jäällä!</xt>
         </xg>
       </tg>
     </mg>
@@ -277594,7 +277588,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>skoalbmenjunni</x>
 
-          <xt>kyömynenäinen ihminen tai poro</xt><!-- oc -->
+          <xt>kyömynenäinen ihminen tai poro</xt>
         </xg>
       </tg>
     </mg>
@@ -286818,7 +286812,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Mii sávvat stuorraoabbái hui ollu lihku riegádanbeivviin.</x>
 
-          <xt>Onnittelemme lämpimästi isosiskoa merkkipäivänä.</xt><!-- oc -->
+          <xt>Onnittelemme lämpimästi isosiskoa merkkipäivänä.</xt>
         </xg>
       </tg>
     </mg>
@@ -286954,7 +286948,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>čeavlás stuorraviellja</x>
 
-          <xt>ylpeä isoveli</xt><!-- oc -->
+          <xt>ylpeä isoveli</xt>
         </xg>
       </tg>
     </mg>
@@ -288276,7 +288270,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Suovssat leat čurotmáđut.</x>
 
-          <xt>Suovssat ovat raatokärpäsen toukkia.</xt><!-- oc -->
+          <xt>Suovssat ovat raatokärpäsen toukkia.</xt>
         </xg>
       </tg>
     </mg>
@@ -290047,7 +290041,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Suvvijat leat dehálaččat dálkeeinnosteapmái.</x>
 
-          <xt>Suviyöt ovat tärkeitä sään ennustamisessa.</xt><!-- oc -->
+          <xt>Suviyöt ovat tärkeitä sään ennustamisessa.</xt>
         </xg>
       </tg>
     </mg>
@@ -290072,7 +290066,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Suvijat leat dehálaččat dálkeeinnosteapmái.</x>
 
-          <xt>Suviyöt ovat tärkeitä sään ennustamisessa.</xt><!-- oc -->
+          <xt>Suviyöt ovat tärkeitä sään ennustamisessa.</xt>
         </xg>
       </tg>
     </mg>
@@ -292069,7 +292063,7 @@ For the full license text, see the link above.</lic>
           <x>Čoavžžut liikojit borrat máđuid, šlieddaelliid ja
           skálžoelliid.</x>
 
-          <xt>Punajalkaviklot syövät mielellään matoja, nilviäisiä ja äyriäisiä.</xt><!-- oc -->
+          <xt>Punajalkaviklot syövät mielellään matoja, nilviäisiä ja äyriäisiä.</xt>
         </xg>
       </tg>
     </mg>
@@ -292102,7 +292096,7 @@ For the full license text, see the link above.</lic>
           <x>Beaivváš ollii dušše jur oidnostit ovdalgo fas jávkkihii ja guđii
           šlietnjasa iežas maŋŋái.</x>
 
-          <xt>Aurinko ehti juuri ja juuri näyttäytyä, ennen kuin se taas katosi ja jätti jälkeensä hohteen.</xt><!-- oc -->
+          <xt>Aurinko ehti juuri ja juuri näyttäytyä, ennen kuin se taas katosi ja jätti jälkeensä hohteen.</xt>
         </xg>
       </tg>
     </mg>
@@ -292510,17 +292504,17 @@ For the full license text, see the link above.</lic>
       </tg>
     </mg>
 
-    <mg><!-- oc -->
-      <tg xml:lang="fin"><!-- oc -->
-        <t pos="N">leka</t><!-- oc -->
+    <mg>
+      <tg xml:lang="fin">
+        <t pos="N">leka</t>
 
         <xg>
           <x>Mus váibmu julká dego muhtin dearppašii šluppohiin.</x>
 
-          <xt>Sydämeni jyskyttää kuin joku löisi lekalla.</xt><!-- oc -->
+          <xt>Sydämeni jyskyttää kuin joku löisi lekalla.</xt>
         </xg>
-      </tg><!-- oc -->
-    </mg><!-- oc -->
+      </tg>
+    </mg>
   </e>
 
   <e>
@@ -293569,7 +293563,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Termomehter čájehii 20° suoivvanis.</x>
 
-          <xt>Lämpömittari näytti varjossa 20 astetta.</xt><!-- oc -->
+          <xt>Lämpömittari näytti varjossa 20 astetta.</xt>
         </xg>
       </tg>
     </mg>
@@ -296176,11 +296170,6 @@ For the full license text, see the link above.</lic>
           <xt>viilekkeeseen</xt>
         </xg>
 
-        <xg>
-          <x>Lávži lea valahis.</x>
-
-          <xt>Suopunki riippuu viilekkeessä vinosti rinnan poikki.</xt><!-- oc -->
-        </xg>
       </tg>
     </mg>
   </e>
@@ -301754,7 +301743,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Muitte fal gokčat vearrega.</x>
 
-          <xt>Muista sulkea veräjä.</xt><!-- oc -->
+          <xt>Muista sulkea veräjä.</xt>
         </xg>
       </tg>
     </mg>
@@ -305972,7 +305961,7 @@ For the full license text, see the link above.</lic>
           <x>Buohkat geain leat fáhkka vuoiŋŋahatvuolšši dovdomearkkat, galget
           bissut ruovttus.</x>
 
-          <xt>Kaikkien, joilla on äkillisen hengitystietulehduksen oireita, on pysyttävä kotona.</xt><!-- oc -->
+          <xt>Kaikkien, joilla on äkillisen hengitystietulehduksen oireita, on pysyttävä kotona.</xt>
         </xg>
       </tg>
     </mg>
@@ -308520,7 +308509,7 @@ For the full license text, see the link above.</lic>
         <xg>
           <x>Skálus lea vilges vuossi.</x>
 
-          <xt>Ämpärissä on valkoinen sanka.</xt><!-- oc -->
+          <xt>Ämpärissä on valkoinen sanka.</xt>
         </xg>
       </tg>
     </mg>
