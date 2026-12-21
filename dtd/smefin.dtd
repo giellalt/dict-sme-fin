@@ -1,80 +1,122 @@
-<!ELEMENT r (lics?, e+, xhtml:script?) >
-<!ATTLIST r xmlns:xhtml CDATA #FIXED "http://www.w3.org/1999/xhtml"
-    xml:lang ( sme ) #IMPLIED
->
+<!-- Dictionary root -->
+<!ELEMENT r (lics?, e+, xhtml:script?)>
 <!ATTLIST r
-      id ( smefin ) #IMPLIED >
-
+    xmlns:xhtml CDATA #FIXED "http://www.w3.org/1999/xhtml"
+    xml:lang (sme) #IMPLIED
+    id (smefin) #IMPLIED
+>
 
 <!-- the header -->
-<!ELEMENT lics (lic, ref*, sourcenote*) >
-<!ATTLIST lics xml:space (default|preserve) 'preserve'
+<!-- Header with license, references, and source notes -->
+<!ELEMENT lics (lic, ref*, sourcenote*)>
+<!ATTLIST lics
+    xml:space (default | preserve) 'preserve'
     xmlns:xhtml CDATA #FIXED "http://www.w3.org/1999/xhtml"
 >
+
+<!-- License text -->
 <!ELEMENT lic (#PCDATA|a)*>
-<!ATTLIST lic xml:lang ( en | nno ) #IMPLIED >
-<!ELEMENT ref (#PCDATA|a|i)*>
-<!ELEMENT sourcenote (#PCDATA|a)*>
-<!ELEMENT a (#PCDATA)>
-<!ELEMENT i (#PCDATA)>
-
-<!ELEMENT e (lg, source?, semantics?, stem*, sources?, mg+) >
-
-
-<!ELEMENT lg ( l ) >
-<!ATTLIST lg freq CDATA #IMPLIED >
-
-<!ELEMENT l (#PCDATA) >
-<!ATTLIST l
-      ader CDATA #IMPLIED
-      pos ( A | Adv | CC | Cmp | CS | Interj | 
-      Mal | mwe | N | Num | Pcle | Po | Pr | Pron | V ) #REQUIRED
-      nr ( Sg | Du | Pl ) #IMPLIED
-      dial ( east | west | torne | varanger ) #IMPLIED
-      sem_type ( Obj | Plc | Fem | Org | Mal | Txt ) #IMPLIED 
-      type ( Dem | Fem | G3 | G7 | Coll | Indef | Interr | Mal | NomAg | Pers | Prop | Refl | Rel |Ord ) #IMPLIED
+<!ATTLIST lic
+    xml:lang (en | nno) #IMPLIED
 >
 
+<!-- Link text -->
+<!ELEMENT a (#PCDATA)>
 
-<!ELEMENT mg (semantics?, l_ref?, tg+ ) >
+<!-- Reference in the header -->
+<!ELEMENT ref (#PCDATA|a|i)*>
 
+<!-- Inline text in a header reference -->
+<!ELEMENT i (#PCDATA)>
+
+<!-- Note about a dictionary source -->
+<!ELEMENT sourcenote (#PCDATA|a)*>
+
+<!-- Dictionary entry -->
+<!ELEMENT e (lg, source?, semantics?, stem*, sources?, mg+)>
+
+<!-- Lemma group -->
+<!ELEMENT lg (l)>
+<!ATTLIST lg
+    freq CDATA #IMPLIED
+>
+
+<!-- Lemma -->
+<!ELEMENT l (#PCDATA)>
+<!ATTLIST l
+    ader CDATA #IMPLIED
+    pos (A | Adv | CC | Cmp | CS | Interj | Mal | mwe | N | Num | Pcle | Po | Pr | Pron
+         | V) #REQUIRED
+    nr (Sg | Du | Pl) #IMPLIED
+    dial (east | west | torne | varanger) #IMPLIED
+    sem_type (Obj | Plc | Fem | Org | Mal | Txt) #IMPLIED
+    type (Dem | Fem | G3 | G7 | Coll | Indef | Interr | Mal | NomAg | Pers | Prop | Refl
+          | Rel | Ord) #IMPLIED
+>
+
+<!-- Meaning group -->
+<!ELEMENT mg (semantics?, l_ref?, tg+)>
+
+<!-- Translation group -->
+<!ELEMENT tg (semantics?, re?, geo?, gramm?, t+, morph_expl?, xg*)>
+<!ATTLIST tg
+    xml:lang (fin) #REQUIRED
+>
+
+<!-- Domain restriction: bot, phys, ... -->
+<!-- Domain or usage restriction -->
+<!ELEMENT re (#PCDATA)>
+
+<!-- Geographic information -->
 <!ELEMENT geo (#PCDATA)>
+
+<!-- Grammatical information -->
 <!ELEMENT gramm (#PCDATA)>
-<!ELEMENT tg (semantics?, re?, geo?, gramm?, t+, morph_expl?, xg* ) >
-<!ATTLIST tg xml:lang ( fin ) #REQUIRED >
 
-<!ELEMENT re (#PCDATA) > <!-- Domain restriction: bot, phys, ... -->
+<!-- Translation -->
+<!ELEMENT t (#PCDATA)>
+<!ATTLIST t
+    dial (east | west | torne | varanger) #IMPLIED
+    t_type (expl | phrase | grammarexpl) #IMPLIED
+    nr (Sg | Pl) #IMPLIED
+    pos (A | S | N | V | Adp | Clt | Adv | P | Pr | Po | Det | Pron | Prop | I | Interj
+         | CC | CS | Im | Npl | Num | Pcle | Prsprc | Phrase | Fp-Cmp | Lp-Cmp | Cmp | X
+         | Xxx | phrase_N | phrase_A | phrase_V | phrase_Adv | g3 | NomAg | mwe | fp-cmp
+         | Abbr | Foc_ba | Adv-N | N-Pron | Adv-CC | Adv-Pron | Adv-CS | CC-CS | A-N |
+         Adv-Po | CMP | A-Adv | Adv-Po-Pron | A-Adv-Pron | A-Adv-N | Adv-N-Po | N-Po |
+         Po-Pron | A-Pron | Foc_gis | Foc_han) #IMPLIED
+    type (Prop | Indef | G3 | NomAg | Coll | Recipr | Pers | PrsPrc | Refl | Dem | Poss
+          | Logo | Rel | Interr | TV | IV | Ord) #IMPLIED
+    hid CDATA #IMPLIED
+    var (sw | no | fi) #IMPLIED
+    href CDATA #IMPLIED
+>
 
-<!ELEMENT t (#PCDATA) >
-<!ATTLIST t dial ( east | west | torne | varanger ) #IMPLIED >
-<!ATTLIST t t_type ( expl | phrase | grammarexpl ) #IMPLIED  >
-<!ATTLIST t nr ( Sg | Pl ) #IMPLIED  >
-<!ATTLIST t pos ( A | S  | N  | V | Adp | Clt |
-            Adv | P | Pr | Po | Det |
-            Pron | Prop | I | Interj | CC | CS | Im | Npl | Num |
-            Pcle | Prsprc | Phrase | Fp-Cmp | Lp-Cmp | Cmp | X  | Xxx |
-      phrase_N | phrase_A | phrase_V | phrase_Adv | g3 | NomAg | mwe | fp-cmp
-          | Abbr | Foc_ba
-          | Adv-N | N-Pron | Adv-CC | Adv-Pron | Adv-CS | CC-CS | A-N | Adv-Po | CMP | A-Adv | Adv-Po-Pron | A-Adv-Pron | A-Adv-N | Adv-N-Po | N-Po | Po-Pron | A-Pron | Foc_gis | Foc_han ) #IMPLIED >
-<!ATTLIST t type ( Prop | Indef | G3 | NomAg | Coll | Recipr | Pers | PrsPrc
-                  | Refl | Dem | Poss | Logo | Rel | Interr | TV | IV | Ord ) #IMPLIED >
-<!ATTLIST t hid CDATA #IMPLIED >
-<!ATTLIST t var ( sw | no | fi )  #IMPLIED >
-<!ATTLIST t href CDATA #IMPLIED >
+<!-- Morphological explanation -->
+<!ELEMENT morph_expl (#PCDATA)>
 
-
+<!-- Example group -->
 <!ELEMENT xg ((x, xt+)+)>
-<!ATTLIST xg re CDATA #IMPLIED >
+<!ATTLIST xg
+    re CDATA #IMPLIED
+>
+
+<!-- Example in the source language -->
 <!ELEMENT x (#PCDATA)>
-<!ATTLIST x src CDATA #IMPLIED >
+<!ATTLIST x
+    src CDATA #IMPLIED
+>
+
+<!-- Example translation -->
 <!ELEMENT xt (#PCDATA)>
-<!ATTLIST xt src CDATA #IMPLIED >
+<!ATTLIST xt
+    src CDATA #IMPLIED
+>
 
-<!ELEMENT morph_expl (#PCDATA) >
-
-<!ELEMENT xhtml:script EMPTY >
-<!ATTLIST xhtml:script type CDATA #FIXED "text/javascript" >
-<!ATTLIST xhtml:script src  CDATA #IMPLIED >
-<!ATTLIST xhtml:script xmlns:xhtml CDATA #FIXED "http://www.w3.org/1999/xhtml" >
-
-
+<!-- XHTML script for displaying the dictionary -->
+<!ELEMENT xhtml:script EMPTY>
+<!ATTLIST xhtml:script
+    type CDATA #FIXED "text/javascript"
+    src CDATA #IMPLIED
+    xmlns:xhtml CDATA #FIXED "http://www.w3.org/1999/xhtml"
+>
