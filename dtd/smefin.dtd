@@ -10,24 +10,21 @@
 <!-- Header with license, references, and source notes -->
 <!ELEMENT lics (lic, ref*, sourcenote*)>
 <!ATTLIST lics
-    xml:space (default | preserve) 'preserve'
+    xml:space (preserve) 'preserve'
     xmlns:xhtml CDATA #FIXED "http://www.w3.org/1999/xhtml"
 >
 
 <!-- License text -->
 <!ELEMENT lic (#PCDATA|a)*>
 <!ATTLIST lic
-    xml:lang (en | nno) #IMPLIED
+    xml:lang (en) #IMPLIED
 >
 
 <!-- Link text -->
 <!ELEMENT a (#PCDATA)>
 
 <!-- Reference in the header -->
-<!ELEMENT ref (#PCDATA|a|i)*>
-
-<!-- Inline text in a header reference -->
-<!ELEMENT i (#PCDATA)>
+<!ELEMENT ref (#PCDATA|a)*>
 
 <!-- Note about a dictionary source -->
 <!ELEMENT sourcenote (#PCDATA|a)*>
@@ -45,13 +42,12 @@
 <!ELEMENT l (#PCDATA)>
 <!ATTLIST l
     ader CDATA #IMPLIED
-    pos (A | Adv | CC | Cmp | CS | Interj | Mal | mwe | N | Num | Pcle | Po | Pr | Pron
-         | V) #REQUIRED
-    nr (Sg | Du | Pl) #IMPLIED
-    dial (east | west | torne | varanger) #IMPLIED
-    sem_type (Obj | Plc | Fem | Org | Mal | Txt) #IMPLIED
-    type (Dem | Fem | G3 | G7 | Coll | Indef | Interr | Mal | NomAg | Pers | Prop | Refl
-          | Rel | Ord) #IMPLIED
+    pos (A | Adv | CC | Cmp | CS | Interj | mwe | N | Num | Pcle | Po | Pr | Pron | V) #REQUIRED
+    nr (Pl) #IMPLIED
+    dial (east | west) #IMPLIED
+    sem_type (Fem | Mal) #IMPLIED
+    type (Dem | G3 | G7 | Coll | Indef | Interr | NomAg | Pers | Prop | Refl | Rel |
+          Ord) #IMPLIED
 >
 
 <!-- Meaning group -->
@@ -76,17 +72,11 @@
 <!-- Translation -->
 <!ELEMENT t (#PCDATA)>
 <!ATTLIST t
-    dial (east | west | torne | varanger) #IMPLIED
+    dial (east | west | torne) #IMPLIED
     t_type (expl | phrase | grammarexpl) #IMPLIED
-    nr (Sg | Pl) #IMPLIED
-    pos (A | S | N | V | Adp | Clt | Adv | P | Pr | Po | Det | Pron | Prop | I | Interj
-         | CC | CS | Im | Npl | Num | Pcle | Prsprc | Phrase | Fp-Cmp | Lp-Cmp | Cmp | X
-         | Xxx | phrase_N | phrase_A | phrase_V | phrase_Adv | g3 | NomAg | mwe | fp-cmp
-         | Abbr | Foc_ba | Adv-N | N-Pron | Adv-CC | Adv-Pron | Adv-CS | CC-CS | A-N |
-         Adv-Po | CMP | A-Adv | Adv-Po-Pron | A-Adv-Pron | A-Adv-N | Adv-N-Po | N-Po |
-         Po-Pron | A-Pron | Foc_gis | Foc_han) #IMPLIED
-    type (Prop | Indef | G3 | NomAg | Coll | Recipr | Pers | PrsPrc | Refl | Dem | Poss
-          | Logo | Rel | Interr | TV | IV | Ord) #IMPLIED
+    nr (Pl) #IMPLIED
+    pos (A | N | V | Adv | Pr | Po | Pron | Interj | CC | CS | Num | Pcle | Cmp | mwe) #IMPLIED
+    type (Prop | Indef | PrsPrc) #IMPLIED
     hid CDATA #IMPLIED
     var (sw | no | fi) #IMPLIED
     href CDATA #IMPLIED
